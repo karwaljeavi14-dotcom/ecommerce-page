@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Product Store</h1>
+
+    <div class="controls">
+        <label>Filter by Category:</label>
+        <select id="categoryFilter">
+            <option value="all">All</option>
+            <option value="electronics">Electronics</option>
+            <option value="clothing">Clothing</option>
+            <option value="books">Books</option>
+        </select>
+
+        <label>Sort Products:</label>
+        <select id="sortOption">
+            <option value="priceAsc">Price: Low to High</option>
+            <option value="priceDesc">Price: High to Low</option>
+            <option value="nameAsc">Name: A–Z</option>
+            <option value="ratingDesc">Rating: High to Low</option>
+        </select>
+    </div>
+
+    <hr>
+
+    <div id="productList"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
